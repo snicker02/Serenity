@@ -79,3 +79,7 @@ Open the project folder in Godot Engine 4.x.
 Run the main scene to start creating.
 
 Created by Brad Stefanov with assistance from Gemini 
+
+## License
+
+MIT — see [LICENSE](LICENSE).
